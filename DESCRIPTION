@@ -48,7 +48,7 @@ Suggests:
     RColorBrewer
 Remotes:
     Data-Wise/medrobust,
-    Data-Wise/probmed
+    Data-Wise/probmed@v0.4.2
 Config/Needs/website:
     pkgdown,
     quarto

@@ -18,7 +18,7 @@
 #' the package (medsim keeps estimators external — it `Suggests` companion
 #' packages, never hard-depends on them).  The prototype lives at
 #' `pmed-modern-sobol/03-sobol-pmed/sims/sobol_pmed.R`; `source()` it (or load
-#' the future `probmed` export) before running, or pass it via `estimator`.
+#' `probmed::sobol_pmed` from probmed v0.4.2; later versions are core-only) before running, or pass it via `estimator`.
 #'
 #' The external `sobol_pmed(d, ...)` is expected to return a list with
 #' `P_med_sobol` (scalar) and `ci` (length-2 numeric `c(lower, upper)`).

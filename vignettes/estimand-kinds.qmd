@@ -82,7 +82,7 @@ corner-mean algebra.
 
 ```{r}
 #| label: gauge
-library(probmed)  # provides ward_residual(), the default estimator
+library(probmed)  # needs probmed v0.4.2: ward_residual() is the default estimator
 
 scn_gauge <- medsim_scenario_gauge("interaction", true_params = list(kappa = 0.4))
 
@@ -95,7 +95,8 @@ results_gauge <- medsim_run(
 summary(results_gauge)
 ```
 
-`medsim_method_gauge()` wraps `probmed::ward_residual()` by default and
+`medsim_method_gauge()` wraps `probmed::ward_residual()` by default (probmed v0.4.2; probmed 0.5.0 and the
+`main` and `dev` branches are core-only and do not export it, so pass `estimator` there) and
 supports both analytic (influence-function) and percentile-bootstrap CIs via
 `se_method`:
 
