@@ -22,7 +22,7 @@
 #'
 #' The estimator is **not vendored** (medsim keeps estimators external). Pass it
 #' via `estimator`, or default to an object named `ward_residual` on the search
-#' path / `probmed::ward_residual`. The estimator must return an S7
+#' path / `probmed::ward_residual` (probmed v0.4.2; later versions are core-only). The estimator must return an S7
 #' `GaugePmedResult` (read via `@p_med/@p_med_ci/@W/@W_ci`) or a plain list with
 #' fields `p_med`, `p_med_ci` (length 2), `W`, `W_ci` (length 2).
 #'
@@ -55,7 +55,7 @@ medsim_method_gauge <- function(data, params = list(),
   }
   if (!is.function(estimator)) {
     stop("estimator must be a function. Provide ward_residual() via the ",
-         "'estimator' argument or load probmed (see ?medsim_method_gauge).")
+         "'estimator' argument or load probmed v0.4.2, which exports it (see ?medsim_method_gauge).")
   }
 
   res <- estimator(data, covars = covars, K = K, ci_level = ci_level,
