@@ -2,7 +2,7 @@ url: https://data-wise.github.io/medsim/
 
 template:
   bootstrap: 5
-  bootswatch: litera
+  # No Bootswatch theme: litera set paragraphs in Georgia over base_font (two body fonts), as medfit's home-page audit H1 found.
   bslib:
     # Consistent academic blue across ecosystem
     primary: "#0054AD"
