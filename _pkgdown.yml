@@ -71,53 +71,74 @@ logo:
 
 navbar:
   structure:
-    left:  [home, reference, articles, ecosystem, status, news]
+    left:  [home, start, workflow, cookbook, reference, project]
     right: [search, github, lightswitch]
   components:
     home:
       icon: fas fa-home fa-lg
       href: index.html
       aria-label: Home
+    start:
+      text: Start
+      menu:
+      - text: "Getting started"
+        href: articles/getting-started.html
+      - text: "Tutorial: your first coverage study"
+        href: articles/tutorial-first-study.html
+      - text: "Install"
+        href: index.html#installation
+    workflow:
+      text: Workflow
+      menu:
+      - text: "1 Design"
+      - text: "Estimand kinds"
+        href: articles/estimand-kinds.html
+      - text: "Missing-data mediation"
+        href: articles/missing-data-mediation.html
+      - text: "─────────────"
+      - text: "2 Run"
+      - text: "Cluster testing (two-tier model)"
+        href: articles/cluster-testing.html
+      - text: "─────────────"
+      - text: "3 Analyze and report"
+      - text: "Analyzing and reporting results"
+        href: articles/analyzing-results.html
+    cookbook:
+      text: Cookbook
+      href: articles/cookbook.html
     reference:
       text: Reference
       href: reference/index.html
-    articles:
-      text: Vignettes
+    project:
+      text: Project
       menu:
-      - text: "Getting Started"
-        href: articles/getting-started.html
-      - text: "Tutorial: Your First Coverage Study"
-        href: articles/tutorial-first-study.html
-      - text: "Analyzing and Reporting Results"
-        href: articles/analyzing-results.html
-      - text: "Cookbook: Recipes for Common Tasks"
-        href: articles/cookbook.html
-      - text: "Cluster Testing (two-tier model)"
-        href: articles/cluster-testing.html
-      - text: "Missing-Data Mediation"
-        href: articles/missing-data-mediation.html
-      - text: "Estimand Kinds"
-        href: articles/estimand-kinds.html
-    ecosystem:
-      text: Ecosystem
-      href: https://data-wise.github.io/mediationverse/articles/ecosystem.html
-    status:
-      icon: fas fa-chart-line
-      text: Status
-      menu:
-      - text: "Package Status Dashboard"
-        href: https://github.com/data-wise/mediationverse/blob/main/STATUS.md
-      - text: "Development Roadmap"
-        href: https://data-wise.github.io/mediationverse/articles/roadmap.html
-      - text: "Contributing Guide"
+      - text: "Changelog"
+        href: news/index.html
+      - text: "─────────────"
+      - text: "mediationverse"
+        href: https://data-wise.github.io/mediationverse/articles/ecosystem.html
+      - text: "Contributing"
         href: https://data-wise.github.io/mediationverse/articles/contributing.html
-    news:
-      text: News
-      href: news/index.html
     github:
       icon: fab fa-github fa-lg
       href: https://github.com/data-wise/medsim
       aria-label: GitHub
+
+articles:
+  - title: "Start"
+    contents:
+      - getting-started
+      - tutorial-first-study
+  - title: "Workflow"
+    desc: "The four steps of a study: design, run, analyze, report"
+    contents:
+      - estimand-kinds
+      - missing-data-mediation
+      - cluster-testing
+      - analyzing-results
+  - title: "Cookbook"
+    contents:
+      - cookbook
 
 reference:
 - title: End-to-End Workflow
