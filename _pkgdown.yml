@@ -130,7 +130,7 @@ articles:
       - getting-started
       - tutorial-first-study
   - title: "Workflow"
-    desc: "The four steps of a study: design, run, analyze, report"
+    desc: "The steps of a study: design, run, then analyze and report"
     contents:
       - estimand-kinds
       - missing-data-mediation
