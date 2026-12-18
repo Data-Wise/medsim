@@ -9,8 +9,8 @@
 [![Lifecycle](https://img.shields.io/badge/lifecycle-stable-brightgreen)](https://lifecycle.r-lib.org/articles/stages.html)
 [![Repo status](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 [![R-CMD-check](https://img.shields.io/github/actions/workflow/status/Data-Wise/medsim/R-CMD-check.yaml?branch=main&label=R-CMD-check)](https://github.com/Data-Wise/medsim/actions/workflows/R-CMD-check.yaml)
-[![website](https://img.shields.io/github/actions/workflow/status/Data-Wise/medsim/pkgdown.yaml?branch=main&label=website)](https://github.com/Data-Wise/medsim/actions/workflows/pkgdown.yaml)
 [![Codecov](https://codecov.io/gh/Data-Wise/medsim/branch/main/graph/badge.svg)](https://app.codecov.io/gh/Data-Wise/medsim)
+[![website](https://img.shields.io/github/actions/workflow/status/Data-Wise/medsim/pkgdown.yaml?branch=main&label=website)](https://github.com/Data-Wise/medsim/actions/workflows/pkgdown.yaml)
 [![Commits since release](https://img.shields.io/github/commits-since/Data-Wise/medsim/latest/dev?label=dev%20since%20release)](https://github.com/Data-Wise/medsim/compare/main...dev)
 <!-- badges: end -->
 
