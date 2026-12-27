@@ -19,13 +19,18 @@ workflow for running a simulation study.
 
 ## Installation
 
-Install the development version from GitHub:
+Install the latest release from the [Data-Wise r-universe](https://data-wise.r-universe.dev/medsim):
 
 ```{r}
 #| label: install
 #| eval: false
-# install.packages("pak")
-pak::pak("Data-Wise/medsim")
+install.packages(
+  "medsim",
+  repos = c(
+    "https://data-wise.r-universe.dev",
+    "https://cloud.r-project.org"
+  )
+)
 ```
 
 ## Quick Start

@@ -31,7 +31,13 @@ the Monte-Carlo product interval on the Rubin-pooled paths (`MC-CI`).
 ```{r}
 #| label: install
 #| eval: false
-pak::pak("Data-Wise/medsim")
+install.packages(
+  "medsim",
+  repos = c(
+    "https://data-wise.r-universe.dev",
+    "https://cloud.r-project.org"
+  )
+)
 ```
 
 `medsim_method_mbco_mi()` needs `mice` (multiple imputation); without it, it

@@ -51,22 +51,26 @@ See [Ecosystem Coordination](https://github.com/data-wise/medfit/blob/main/plann
 
 ## Installation
 
-Install from the [data-wise r-universe](https://data-wise.r-universe.dev/medsim)
-(pre-built binaries — no compiler needed):
-
-``` r
+```r
 install.packages(
   "medsim",
-  repos = c("https://data-wise.r-universe.dev", "https://cloud.r-project.org")
+  repos = c(
+    "https://data-wise.r-universe.dev",
+    "https://cloud.r-project.org"
+  )
 )
 ```
 
-Or the development version from GitHub:
+This installs the latest release from the [Data-Wise r-universe](https://data-wise.r-universe.dev/medsim), which has
+binaries for recent R versions on many systems; elsewhere R builds the package from source.
 
-``` r
-# install.packages("pak")
-pak::pak("data-wise/medsim")
+For the `dev` branch, with changes since that release, use [pak](https://pak.r-lib.org):
+
+```r
+pak::pak("Data-Wise/medsim@dev")
 ```
+
+For a fixed [release](https://github.com/Data-Wise/medsim/releases), for example for a paper, put its tag after the `@`.
 
 ## Quick Start
 
